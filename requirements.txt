@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+nltk
+pdfplumber
+PyPDF2
+pytesseract
+Pillow
+jupyter

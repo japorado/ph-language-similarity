@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+
+# Source texts and large intermediates are not redistributed (see README, "Data").
+data/raw_pdfs/
+data/extracted_texts/
+data/cleaned_texts/
+data/tokens/
